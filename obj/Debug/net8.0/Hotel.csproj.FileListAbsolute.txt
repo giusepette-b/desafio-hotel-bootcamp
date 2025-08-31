@@ -1,0 +1,14 @@
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.GeneratedMSBuildEditorConfig.editorconfig
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.AssemblyInfoInputs.cache
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.AssemblyInfo.cs
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.csproj.CoreCompileInputs.cache
+/home/giusepette/Documentos/DesafioHotel/Hotel/bin/Debug/net8.0/Hotel
+/home/giusepette/Documentos/DesafioHotel/Hotel/bin/Debug/net8.0/Hotel.deps.json
+/home/giusepette/Documentos/DesafioHotel/Hotel/bin/Debug/net8.0/Hotel.runtimeconfig.json
+/home/giusepette/Documentos/DesafioHotel/Hotel/bin/Debug/net8.0/Hotel.dll
+/home/giusepette/Documentos/DesafioHotel/Hotel/bin/Debug/net8.0/Hotel.pdb
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.dll
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/refint/Hotel.dll
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.pdb
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/Hotel.genruntimeconfig.cache
+/home/giusepette/Documentos/DesafioHotel/Hotel/obj/Debug/net8.0/ref/Hotel.dll
